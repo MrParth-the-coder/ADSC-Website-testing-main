@@ -221,13 +221,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - [Next.js](https://nextjs.org/) and [Tailwind CSS](https://tailwindcss.com/) for providing excellent tools
 - The open source community for inspiration and support
 
-## 👤 Contributors
 
-<a href="https://github.com/krishna-dharsandia/adsc-platform/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=krishna-dharsandia/adsc-platform" />
-</a>
-
----
 
 <div align="center" style="margin-top: 2rem;">
 
